@@ -1,0 +1,6 @@
+import { Platform } from 'react-native';
+
+// Detect current platform for conditional rendering/styling
+export const isWeb = Platform.OS === 'web';
+export const isAndroid = Platform.OS === 'android';
+export const isIOS = Platform.OS === 'ios';
